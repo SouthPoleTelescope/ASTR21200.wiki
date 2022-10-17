@@ -2,7 +2,10 @@ Welcome to the ASTR21200 wiki!
 
 Class time and place: Tuesday and Thursday, 5:00 - 6:20pm, ESS 450
 
-Instructor: Bradford Benson (bbenson 'at' astro.uchicago.edu, ERC 589)
+Instructor: 
+* Bradford Benson
+* Email: bbenson 'at' astro.uchicago.edu
+* Office: Eckhardt Research Center (ERC) 589
 
 Office hours: TBD
 
