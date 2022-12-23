@@ -28,66 +28,66 @@ https://github.com/drphilmarshall/GettingStarted
 
 # Astronomy Software
 
-###ds9
+### ds9
 
 Versatile tool for viewing fits files (images).
 http://ds9.si.edu/site/Home.html
 
-###Source Extractor
+### Source Extractor
 
 Source Extractor is used to extract object catalogs from astronomical images.
 http://www.astromatic.net/software/sextractor
 http://astroa.physics.metu.edu.tr/MANUALS/sextractor/Guide2source_extractor.pdf
 The website http://www.astromatic.net/ also hosts many other useful astronomy software packages.
 
-###topcat
+### topcat
 
 Helpful for interactive viewing of large catalogs, including in fits or VOTable format. Can interface with ds9 via the samp protocol.
 http://www.star.bris.ac.uk/~mbt/topcat/
 
-###IRAF
+### IRAF
 
 Iraf used to be THE software package for astronomy. It has lots of features, but is quite cumbersome to work with.
 http://iraf.noao.edu/
 Most (all?) iraf packages have been ported to python via pyraf. Pyraf has now also been deprecated.
 
-###HEASoft and FTOOLS
+### HEASoft and FTOOLS
 
 NASA's High Energy Astrophysics Science Archive Research Center ([HEASARC](https://heasarc.gsfc.nasa.gov/)) maintains many tools and packages for working with FITS files. We will work with the [FTOOLS](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/) suite, and in particular the [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftpixcalc.html)ftpixcalc task.
 
-###IDL
+### IDL
 
 IDL used to be the other standard software package in astronomy. Quite powerful, but also quite expensive. http://www.idlcoyote.com/
 The Math SINC site has IDL licenses that can be used for this lab.
 
 # Useful Web-based Astronomy Tools
 
-###astrometry.net
+### astrometry.net
 
 Input an image of the sky, and astrometry.net will tell you exactly what part of the sky it is showing. If given an input FITS image, it will return a FITS image with the correct astrometric header, so that pixel coordinates are mapped to (R.A., Dec.) coordinates. astrometry.net can also be installed locally on your computer.
 http://astrometry.net/
 
-###StarAlt
+### StarAlt
 
 Web tool to help plan observations.
 http://catserver.ing.iac.es/staralt/index.php
 
-###Heavens Above
+### Heavens Above
 
 Has lots of useful information beyond satellite information, such as twilight times, and a full sky viewer.
 http://www.heavens-above.com/
 
-###Simbad
+### Simbad
 
 Astronomical database:
 http://simbad.u-strasbg.fr/simbad/
 
-###NED
+### NED
 
 Database for extragalactic objects:
 https://ned.ipac.caltech.edu/
 
-###AAVSO Finding Charts
+### AAVSO Finding Charts
 
 The American Association of Variable Star Observers has a nice finding chart tool:
 https://www.aavso.org/apps/vsp/
