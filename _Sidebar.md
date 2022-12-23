@@ -1,5 +1,5 @@
 General Information
-* [Syllabus](ASTR21200/blob/main/Documents/ASTR21200_Syllabus.pdf)
+* [Syllabus](blob/main/Documents/ASTR21200_Syllabus.pdf)
 * Schedule
 * [Stone Edge Observatory](wiki/Stone-Edge-Observatory)
 
