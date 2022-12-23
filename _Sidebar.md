@@ -1,6 +1,7 @@
 General Information
 * Syllabus
 * Schedule
+* [Stone Edge Observatory](wiki/Stone-Edge-Observatory)
 
 Labs and Write-ups
 * Lab Report Guidelines
