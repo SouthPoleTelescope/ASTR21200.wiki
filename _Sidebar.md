@@ -9,4 +9,4 @@ Labs and Write-ups
 * Lab3
 
 Computing Resources
-* (Astronomy Software]
+* [Astronomy Software]
