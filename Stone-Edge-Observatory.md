@@ -41,6 +41,6 @@ The Stoneedge Observatory telescope data is available:
 * * If you log in (see information above) under /data/images/StoneEdge/0.5meter/Year/Date/Observation/File.fits
 
 * For Queue observations
- ** On the FITS viewer under [stars.uchicago.edu/queue](http://stars.uchicago.edu/queue)
- ** As raw files under [stars.uchicago.edu/images/queue](http://stars.uchicago.edu/images/queue/)
- ** If you log in (see information above) under /data/images/queue/username/observation/File.fits
+ * * On the FITS viewer under [stars.uchicago.edu/queue](http://stars.uchicago.edu/queue)
+ * * As raw files under [stars.uchicago.edu/images/queue](http://stars.uchicago.edu/images/queue/)
+ * * If you log in (see information above) under /data/images/queue/username/observation/File.fits
