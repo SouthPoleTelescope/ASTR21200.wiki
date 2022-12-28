@@ -21,9 +21,10 @@ will print every row where the number in the fourth column is smaller than 10. T
 
 Note that the header lines (starting with a #) does not meet the criterion, and thus is not printed. To preserve it, you could change the line to one of these
 
-`awk '{if(NR==1 || <10) print }' objects.dat`
-
-`awk '{if(=="#" || <10) print }' objects.dat`
+```
+awk '{if(NR==1 || <10) print }' objects.dat
+awk '{if(=="#" || <10) print }' objects.dat
+```
 
 More information about awk can be found here:
 https://www.gnu.org/software/gawk/manual/gawk.html
