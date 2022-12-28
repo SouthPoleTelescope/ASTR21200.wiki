@@ -21,17 +21,22 @@ takes the difference between img1.fits and img2.fits, and writes the result to o
 
 An easy way to take the average of a number of images is through a line like this:
 
-ftpixcalc out.fits "(a+b+c+d)/4" a=img1.fits b=img2.fits c=img3.fits d=img4.fits
+`ftpixcalc out.fits "(a+b+c+d)/4" a=img1.fits b=img2.fits c=img3.fits d=img4.fits`
+
 It's also possible to take the median:
 
-ftpixcalc out.fits bitpix=-32 "MEDIAN({a,b,c})" a=img1.fits b=img2.fits c=img3.fits
+`ftpixcalc out.fits bitpix=-32 "MEDIAN({a,b,c})" a=img1.fits b=img2.fits c=img3.fits`
+
 ftstat prints out statistics about an object:
 
-ftstat img1.fits
+`ftstat img1.fits`
+
 It can even do sigma-clipping on the fly:
 
-ftstat img1.fits centroid=NO clip=YES sigma=5.0
+`ftstat img1.fits centroid=NO clip=YES sigma=5.0`
+
 The description for ftools tasks can be viewed through fthelp, e.g.
 
-fthelp ftstat
+`fthelp ftstat`
+
 or on the web (see links above).
