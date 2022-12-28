@@ -22,17 +22,9 @@ To adjust the software settings, you will need to make a configuration file. You
 
 ## Set-up
 
-Copy the following files to your directory:
+Copy the following files to your directory: [default.se](../blob/main/Tutorials/default.se) [default.param](../blob/main/Tutorials/default.param)
 
-../blob/Tutorials/default.se
-
-../blob/Tutorials/default.param
-
-These are your default configuration and default parameter files, respectively. Also copy:
-
-https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.conv 
-
-https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.nnw 
+These are your default configuration and default parameter files, respectively. Also copy: [default.conv](../blob/main/Tutorials/default.conv)[default.nnw](../blob/main/Tutorials/default.nnw)
 
 These files relate to optimizing the object detection, but we will not modify them in the labs. 
 
