@@ -16,3 +16,4 @@ Computing Resources
 * [LaTeX](wiki/Latex)
 * [Python](wiki/Python)
 * [Jupyter](wiki/Jupyter)
+* [GitHub](wiki/Github)
