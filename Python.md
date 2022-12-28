@@ -25,11 +25,11 @@ The second way to use python is in script mode. You write a text file containing
 
 [Jupyter notebooks](https://jupyter.org/)
 
-Jupyter notebooks are a great way to keep code organized and documented. Jupyter can be used with several kernels, including python. Please see [here](wiki/Jupyter) for further instructions specific to this class.
+[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented. Jupyter can be used with several kernels, including python. Please see [here](wiki/Jupyter) for further instructions specific to this class.
 
 [Google Colab](https://research.google.com/colaboratory/)
 
-Google Colab lets you run python code (in notebook format) on Google's computers. This means that there is no need for you to install python on your own computer. It also makes it easy to share your notebook with others through Google Drive and/or github, and thus to work collaboratively on code. Our experience shows that if you need a particular python package for your project, it is much easier to ``install'' it on Google Colab than your own computer or the Computing Lab.
+[Google Colab](https://research.google.com/colaboratory/) lets you run python code (in notebook format) on Google's computers. This means that there is no need for you to install python on your own computer. It also makes it easy to share your notebook with others through Google Drive and/or github, and thus to work collaboratively on code. Our experience shows that if you need a particular python package for your project, it is much easier to ``install'' it on Google Colab than your own computer or the Computing Lab.
 
 ### Python tutorials for this class
 
