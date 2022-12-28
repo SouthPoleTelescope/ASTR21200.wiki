@@ -10,7 +10,7 @@ Additional information on the SEO CCD camera can be found on the sub-page [SEO 
 
 Additional information on the SEO CMOS camera can be found on the sub-page [SEO SBIG CMOS camera](https://wiki.uchicago.edu/display/2HA/SEO+SBIG+CMOS+camera).
 
-## Data from SEO
+## Downloading Data from SEO
 
 Most of the data is on the [Stars Server](https://stars.uchicago.edu/). Information on the file organization on the stars server is on the Project page under [Guide to the Stars Server](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
 
