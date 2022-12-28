@@ -11,9 +11,12 @@ Labs and Write-ups
 
 Computing Resources
 * [Astronomy Software](wiki/Astronomy-Software)
-* [Image Add, Sub, Arithmetic](wiki/Image-Arithmetic)
-* [Awk and Sed](wiki/Awk-Sed)
-* [LaTeX](wiki/Latex)
 * [Python](wiki/Python)
+* [GitHub](wiki/Github)
+* [ds9](wiki/ds9)
+* [LaTeX](wiki/Latex)
 * [Jupyter](wiki/Jupyter)
 * [GitHub](wiki/Github)
+* [LaTeX](wiki/Latex)
+* [Image Add, Sub, Arithmetic](wiki/Image-Arithmetic)
+* [Awk and Sed](wiki/Awk-Sed)
