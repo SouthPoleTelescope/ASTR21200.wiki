@@ -39,7 +39,7 @@ Data file for python tutorial: [test_data.txt](blob/master/tutorials/test_data.t
 [Python notebook](blob/master/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.
 Fits files: [00000025.BIAS.FIT](blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](blob/master/tutorials/00000026.BIAS.FIT)
 
-###Installing python on your laptop
+### Installing python on your laptop
 
 Python is available for all common operating systems. The easiest way to install it is through [anaconda](https://docs.continuum.io/anaconda/). Anaconda includes all the packages needed for this lab, in particular numpy and astropy. Anaconda does take up significant disk space, so instead you could install miniconda along with the packages you need.
 
