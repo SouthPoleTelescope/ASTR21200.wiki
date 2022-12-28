@@ -2,9 +2,11 @@
 
 awk is useful for performing calculations on tabular data, as well as other things. Consider the following data file:
 
-> # Name RA Dec V-mag
-> Object1 12.3456789 45.012345 4.0
-> Object2 98.987654 0.345678 15.0
+`# Name RA Dec V-mag`
+
+`Object1 12.3456789 45.012345 4.0`
+
+`Object2 98.987654 0.345678 15.0`
 
 `Object3 240.456789 -30.345678 6.9`
 
