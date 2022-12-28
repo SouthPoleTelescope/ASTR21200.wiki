@@ -33,11 +33,11 @@ Google Colab lets you run python code (in notebook format) on Google's computers
 
 ### Python tutorials for this class
 
-[General python tutorial](blob/master/tutorials/Python%20Primer%20notebook.ipynb)
-Data file for python tutorial: [test_data.txt](blob/master/tutorials/test_data.txt)
+[General python tutorial](../blob/main/tutorials/Python%20Primer%20notebook.ipynb)
+Data file for python tutorial: [test_data.txt](../blob/main/tutorials/test_data.txt)
 
-[Python notebook](blob/master/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.
-Fits files: [00000025.BIAS.FIT](blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](blob/master/tutorials/00000026.BIAS.FIT)
+[Python notebook](../blob/main/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.
+Fits files: [00000025.BIAS.FIT](../blob/main/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](../blob/main/tutorials/00000026.BIAS.FIT)
 
 ### Installing python on your laptop
 
