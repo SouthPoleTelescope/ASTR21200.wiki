@@ -24,9 +24,9 @@ To adjust the software settings, you will need to make a configuration file. You
 
 Copy the following files to your directory:
 
-https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.se
+../blob/Tutorials/default.se
 
-https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.param
+../blob/Tutorials/default.param
 
 These are your default configuration and default parameter files, respectively. Also copy:
 
