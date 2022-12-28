@@ -5,8 +5,11 @@ We will use style files provided by the American Astronomical Society (AAS), ava
 An example LaTeX document is [example.tex](../blob/main/Documents/example.tex) in this repository, along with [references.bib](../blob/main/Documents/references.bib) as example references file. You will also need [sofi_composite_2_crop.jpg](../blob/main/Documents/sofi_composite_2_crop.jpg) to compile without errors. To compile this document, execute the following from the command line:
 
 `pdflatex example.tex
+
 bibtex example
+
 pdflatex example.tex
+
 pdflatex example.tex`
 
 Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of. On uhura, you can view the resulting pdf file using evince or okular.
