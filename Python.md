@@ -15,17 +15,17 @@ through [Google Colab](https://research.google.com/colaboratory/) notebooks
 
 **Shell mode**
 
-In shell mode, you simply type the command python or python3 into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal will show >>>, which means you can now type in python commands and the interpreter will execute those commands. Note that on the Computing Lab machines, python invokes python2.7, so you need to call python3 to get python3.
+In shell mode, you simply type the command python or python3 into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal will show >>>, which means you can now type in python commands and the interpreter will execute those commands. 
 
 **Python programs / script**
 
-The second way to use python is in script mode. You write a text file containing all of the python commands you want python to execute, in the order that you want them done. After you save this file, which is called a script, you type python into a terminal with your script filename as the first argument, and the python interpreter reads the script and executes it line by line. An example is the [rdj2aau.py](blob/master/exoplanet/rdj2aau.py) script that you can use to convert a list of RA, Dec, JD to azimuth, altitude, and UT date. In this case it takes two additional filenames for the input and output files:
+The second way to use python is in script mode. You write a text file containing all of the python commands you want python to execute, in the order that you want them done. After you save this file, which is called a script, you type python into a terminal with your script filename as the first argument, and the python interpreter reads the script and executes it line by line. An example is the [rdj2aau.py](../blob/main/Tutorials/rdj2aau.py) script that you can use to convert a list of RA, Dec, JD to azimuth, altitude, and UT date. In this case it takes two additional filenames for the input and output files:
 
-python rdj2aau.py in.txt out.txt
+`python rdj2aau.py in.txt out.txt`
 
 [Jupyter notebooks](https://jupyter.org/)
 
-Jupyter notebooks are a great way to keep code organized and documented. Jupyter can be used with several kernels, including python. Please see [here](wiki/jupyter) for further instructions specific to this class.
+Jupyter notebooks are a great way to keep code organized and documented. Jupyter can be used with several kernels, including python. Please see [here](wiki/Jupyter) for further instructions specific to this class.
 
 [Google Colab](https://research.google.com/colaboratory/)
 
