@@ -11,3 +11,4 @@ Labs and Write-ups
 
 Computing Resources
 * [Astronomy Software](wiki/Astronomy-Software)
+* [Image Add, Sub, Arithmetic](wiki/Image-Arithmetic)
