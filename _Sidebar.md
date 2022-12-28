@@ -15,3 +15,4 @@ Computing Resources
 * [Awk and Sed](wiki/Awk-Sed)
 * [LaTeX](wiki/Latex)
 * [Python](wiki/Python)
+* [Jupyter](wiki/Jupyter)
