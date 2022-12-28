@@ -14,3 +14,4 @@ Computing Resources
 * [Image Add, Sub, Arithmetic](wiki/Image-Arithmetic)
 * [Awk and Sed](wiki/Awk-Sed)
 * [LaTeX](wiki/Latex)
+* [Python](wiki/Python)
