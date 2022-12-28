@@ -27,8 +27,8 @@ Various options:
 * Access FITS Viewer at: https://stars.uchicago.edu/
 * Access the raw folder structure at: http://stars.uchicago.edu/images/
 * Download entire folders:
- * Use WGET as described in [Guide to the Stars Server -> Remote Access / File Transfer](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
- * From python use [SEO UChicago > Pipeline > DataDownload.ipynb](https://drive.google.com/file/d/1PXDaOjAe5TLqUqrWNtlWcVNzUQEIS78s/view?usp=sharing): Open the ipynp with google colab or download it to your computer and run it there.
+* * Use WGET as described in [Guide to the Stars Server -> Remote Access / File Transfer](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
+* * From python use [SEO UChicago > Pipeline > DataDownload.ipynb](https://drive.google.com/file/d/1PXDaOjAe5TLqUqrWNtlWcVNzUQEIS78s/view?usp=sharing): Open the ipynp with google colab or download it to your computer and run it there.
 
 Look at the [Guide to the Stars Server](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server) for more information on STARS and the FITS Viewer.
 
